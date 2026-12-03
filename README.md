@@ -1,5 +1,7 @@
 ### Welcome! Sup? My name is Luiz, i´am Full-Stack Developer and this is the place where I publish my personal projects.
 
+### For profissional contact, access Linkedin in my bio (:
+
 ### 👨‍💻 A little more about me
 
 <p align="center">
