@@ -1,3 +1,12 @@
+### Welcome! Sup? My name is Luiz, i´am Full-Stack Developer and this is the place where I publish my personal projects.
+
+### 👨‍💻 A little more about me
+
+<p align="center">
+  <img
+  src="https://raw.githubusercontent.com/Middoken/Middoken/cf5c82931002330942edabd213cfeebe2d7cc5d3/luiz-dev.png.png" alt="Luiz, desenvolvedor full-stack" width="900" />
+</p>
+
 ### 📊 GitHub Stats
 
 <p align="center">
@@ -6,9 +15,3 @@
   />
 </p>
 
-### 👨‍💻 A little more about me
-
-<p align="center">
-  <img
-  src="https://raw.githubusercontent.com/Middoken/Middoken/e986cd41c3a8b7da670d84420e681245a6d70999/luiz.png.png" alt="Luiz, desenvolvedor full-stack" width="600" />
-</p>
