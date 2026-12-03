@@ -96,3 +96,9 @@
     src="https://github-readme-streak-stats.herokuapp.com/?user=Middoken&theme=tokyonight"
   />
 </p>
+
+### 👨‍💻 Sobre mim
+
+ <p align="center">
+    img src="./assets/luiz.png" alt="Luiz, desenvolvedor full-stack" width="600" />
+ </p>
