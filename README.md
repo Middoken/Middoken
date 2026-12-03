@@ -100,5 +100,5 @@
 ### 👨‍💻 Sobre mim
 
  <p align="center">
-    img src="./assets/luiz.png" alt="Luiz, desenvolvedor full-stack" width="600" />
+    img src="https://github.com/Middoken/Middoken/blob/e986cd41c3a8b7da670d84420e681245a6d70999/luiz.png.png" alt="Luiz, desenvolvedor full-stack" width="600" />
  </p>
